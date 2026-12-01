@@ -1,6 +1,6 @@
 # GUI_LLM_RL_MA
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 [🔙 Back to Index](README.md)
 
