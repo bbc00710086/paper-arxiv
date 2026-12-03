@@ -1,6 +1,6 @@
 # MA-CoEvo-RL
 
-> Updated on 2026.12.01
+> Updated on 2026.12.03
 
 [🔙 Back to Index](README.md)
 
