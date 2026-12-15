@@ -1,6 +1,6 @@
 # Latent_Reasoning
 
-> Updated on 2026.12.14
+> Updated on 2026.12.15
 
 [🔙 Back to Index](README.md)
 
